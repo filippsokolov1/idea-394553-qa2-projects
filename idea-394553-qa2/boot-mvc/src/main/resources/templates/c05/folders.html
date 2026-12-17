@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Static folders</title>
+    <!-- Target A: static -->
+    <script type="text/javascript" src="/js/app/detail.js"></script>
+    <!-- Target B: public -->
+    <script type="text/javascript" src="/js/pub/public-script.js"></script>
+    <!-- Target C: resources -->
+    <script type="text/javascript" src="/js/res/resources-script.js"></script>
+    <!-- Target D: META-INF/resources -->
+    <script type="text/javascript" src="/js/meta/meta-script.js"></script>
+    <!-- Target E: custom static location -->
+    <script type="text/javascript" src="/js/custom/custom-script.js"></script>
+    <!-- Target F: stylesheet -->
+    <link rel="stylesheet" href="/css/site.css">
+    <!-- Target G: Thymeleaf link expression -->
+    <script type="text/javascript" th:src="@{/js/app/detail.js}"></script>
+    <!-- Target H: letter case -->
+    <script type="text/javascript" src="/JS/App/detail.js"></script>
+    <!-- Target I: a request mapping on the same path -->
+    <script type="text/javascript" src="/js/clash/clash.js"></script>
+</head>
+<body>
+<!-- Target J: image -->
+<img src="/img/logo.svg" alt="logo">
+<!-- Target K: function calls -->
+<button type="button" onclick="confirmDetail()">Confirm</button>
+<button type="button" onclick="reLoad()">Reload</button>
+</body>
+</html>
